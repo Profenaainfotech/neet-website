@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<!-- SEO Meta Tags -->
+<meta name="description" content="Join Profenaa NEET & JEE Foundation courses (Class 6–12) in Coimbatore, Pollachi, Erode, Salem, Udumalpet & Tiruppur. Build strong fundamentals in Physics, Chemistry, Math, and Biology for NEET & JEE success.">
+<meta name="keywords" content="Profenaa Foundation, Foundation Course, NEET Foundation Coimbatore, JEE Foundation Coimbatore, NEET JEE Academy Tamil Nadu,NEET Foundation Coaching in pollachi,Coimbatore">
+
+<meta name="author" content="Profenaa NEET & JEE Academy">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph / Social Sharing -->
+<meta property="og:title" content="Profenaa NEET & JEE Foundation Courses – Build Strong Fundamentals">
+<meta property="og:description" content="Enroll in Profenaa Academy's Foundation Courses in Coimbatore, Pollachi, Erode, Salem, Udumalpet, Tiruppur for NEET & JEE. Early preparation for academic excellence.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.profenaaneetjee.com/foundation.html">
+<meta property="og:image" content="images/academy logo.png">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Profenaa NEET & JEE Foundation Courses">
+<meta name="twitter:description" content="Start your NEET & JEE preparation with Profenaa Foundation Courses in Coimbatore, Pollachi, Erode, Salem, Udumalpet & Tiruppur.">
+<meta name="twitter:image" content="images/academy logo.png">
+<title>Foundation Course</title>
+   <link rel="icon" type="image/png" href="images/academy logo.png">
+  <link rel="stylesheet" href="foundation.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+<!-- navbar  -->
+
+<div id="navbar-placeholder"></div>
+<script src="load.js"></script>
+
+  <section class="hero">
+    <div class="left"></div>
+    <div class="right">
+      <div>
+        <h1>Your Foundation for NEET &amp; JEE</h1>
+        <p>Join our class 6–10 program—build strength in Math, Physics &amp; Chemistry before it matters.</p>
+        <a  href="https://forms.gle/WDAFwibZQncJFW5R7" id="join-us-btn" class="cta">Enroll Now</a>
+      </div>
+    </div>
+  </section>
+
+
+  <script>
+    if (!CSS.supports('animation-timeline','scroll()')) {
+      const hero = document.querySelector('.hero');
+      window.addEventListener('scroll', () => {
+        const rect = hero.getBoundingClientRect();
+        const progress = Math.max(0, Math.min(1, rect.top/window.innerHeight));
+        hero.style.opacity = progress;
+        hero.style.transform = `translateY(${(1-progress)*-30}px)`;
+      });
+    }
+  </script>
+
+  <section class="courses">
+  <h2>NEET/JEE Foundation Courses (Class 6–12)</h2>
+  <p class="intro">A structured, grade-wise journey from foundational concepts to exam readiness.</p>
+  <div class="cards">
+    <div class="card">
+      <h3>Class 6 Foundation</h3>
+      <p><strong>Focus:</strong> Build reasoning in Math &amp; Science.</p>
+      <p><strong>About:</strong> Early exposure fosters curiosity and critical thinking during foundational years.</p>
+    </div>
+    <div class="card">
+      <h3>Class 7 Foundation</h3>
+      <p><strong>Focus:</strong> Introduce scientific thinking and structured problem-solving.</p>
+      <p><strong>About:</strong> Strengthens conceptual clarity to reduce rote learning.</p>
+    </div>
+    <div class="card">
+      <h3>Class 8 Foundation</h3>
+      <p><strong>Focus:</strong> Gradual introduction to PCM fundamentals.</p>
+      <p><strong>About:</strong> Starts integrating exam-style practice and regular assessment.</p>
+    </div>
+    <div class="card">
+      <h3>Class 9 Foundation</h3>
+      <p><strong>Focus:</strong> Deep concept development and logical reasoning.</p>
+      <p><strong>About:</strong> Equips students with higher-order thinking for competitive learning.</p>
+    </div>
+    <div class="card">
+      <h3>Class 10 Foundation</h3>
+      <p><strong>Focus:</strong> NCERT-aligned basics with Olympiad &amp; JEE-style questions.</p>
+      <p><strong>About:</strong> Builds confidence through early exposure to exam patterns.</p>
+    </div>
+    <div class="card">
+      <h3>Class 11–12 Foundation</h3>
+      <p><strong>Focus:</strong> Comprehensive NEET/JEE syllabus with advanced problem-solving.</p>
+      <p><strong>About:</strong> Includes mock tests, doubt sessions, and strategic pacing for peak performance.</p>
+    </div>
+  </div>
+</section>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const cards = document.querySelectorAll('.card');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) e.target.classList.add('in-view');
+      });
+    }, { threshold: 0.1 });
+
+    cards.forEach(c => observer.observe(c));
+  });
+</script>
+
+<section class="testimonials">
+  <h2>What Our Students Say</h2>
+  <p class="intro">Success stories from alumni who transformed through our foundation programs.</p>
+  <div class="grid">
+    <div class="card">
+      <img src="images/aarav.jpg" alt="Student" class="avatar">
+      <h3>Aarav R.</h3>
+      <p class="details">Class 10, scored 98% in NEET Mocks</p>
+      <p class="quote">"Building concepts early gave me confident speed during real exams."</p>
+    </div>
+    <div class="card">
+      <img src="images/priya.jpg" alt="Student" class="avatar">
+      <h3>Priya S.</h3>
+      <p class="details">Class 12, topped her school's JEE Board Exams</p>
+      <p class="quote">"Doubt sessions turned confusion into clarity—I owe my success to the foundation phase."</p>
+    </div>
+    <div class="card">
+      <img src="images/kiran.jpg" alt="Student" class="avatar">
+      <h3>Kiran M.</h3>
+      <p class="details">Class 11, ranked in top 5% of JEE Mocks</p>
+      <p class="quote">"Daily drills and review boosted my problem-solving speed beyond expectations."</p>
+    </div>
+  </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('.card').forEach(card => {
+    const obs = new IntersectionObserver(entries => {
+      if(entries[0].isIntersecting) card.classList.add('in-view');
+    }, { threshold: 0.1 });
+    obs.observe(card);
+  });
+});
+</script>
+
+
+<section class="why-foundation">
+  <h2>Why a Foundation Course?</h2>
+  <p class="intro">Starting early — from classes 6–10 — gives students a head start in concept clarity, problem-solving strength, and exam readiness for NEET/JEE.</p>
+
+  <div class="item">
+    <h3>1. Conceptual Clarity</h3>
+    <p>Foundation courses emphasize deep understanding of core subjects—Physics, Chemistry, Biology & Maths—building strong base for higher-level learning.:contentReference[oaicite:1]{index=1}</p>
+  </div>
+  <div class="item">
+    <h3>2. Problem-Solving Skills</h3>
+    <p>Regular exposure to analytical and application-based questions develops logical thinking and enhances speed & accuracy in competitive problems.</p>
+  </div>
+  <div class="item">
+    <h3>3. Time Management & Exam Awareness</h3>
+    <p>Early mock tests and practice instill time-based strategies and exam pattern familiarity—key to scoring high in NEET/JEE.</p>
+  </div>
+  <div class="item">
+    <h3>4. Confidence & Reduced Stress</h3>
+    <p>Gradual concept-building reduces last-minute cramming and boosts confidence when facing actual exams in classes 11–12.</p>
+  </div>
+  <div class="item">
+    <h3>5. Long-Term Academic Discipline</h3>
+    <p>Consistent study routines, analytical habits, and self-assessment built during foundation years promote academic excellence and lifelong learning skills.</p>
+  </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+  document.querySelectorAll('.item').forEach(el=>{
+    new IntersectionObserver(entries=>{
+      if(entries[0].isIntersecting) el.classList.add('in-view');
+    },{threshold:0.1}).observe(el);
+  });
+});
+</script>
+
+<!-- Footer Placeholder -->
+<div id="footer-placeholder"></div>
+
+<!-- Load Footer -->
+<script src="footer.js"></script>
+
+    <!-- chat  -->
+<div class="floating-whatsapp" onclick="location.href='https://wa.me/+919500027638?text=Hello%20there!'">
+  <div class="icon-container">
+    <i class="fa fa-whatsapp" style="color: white; font-size: 30px;"></i>
+  </div>
+</div>
+
+<!-- form  -->
+
+<!-- Demo content -->
+  <div id="overlay">
+    <div id="popup">
+      <span class="close" id="closeBtn">×</span>
+      <h2>Enroll Now</h2>
+    <form id="contactForm">
+        <div class="input-group">
+          <label>Userame</label>
+          <input type="text" name="username" required>
+        </div>
+        <div class="input-group">
+          <label>Phone number</label>
+          <input type="tel" name="phone" required>
+        </div>
+        <div class="input-group">
+          <label>Email</label>
+          <input type="email" name="email" required>
+        </div>
+        <div class="input-group">
+          <label>course</label>
+          <input type="text" name="course" required>
+        </div>
+        <div class="input-group">
+          <label>Comment</label>
+          <textarea name="comment"></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Submit</button>
+      </form>
+    </div>
+  </div>
+
+<script>
+    const overlay = document.getElementById('overlay');
+    const form = document.getElementById('contactForm');
+    const closeBtn = document.getElementById('closeBtn');
+
+    function lockBackground() {
+      document.body.classList.add('modal-open');
+    }
+    function unlockBackground() {
+      document.body.classList.remove('modal-open');
+    }
+    function showForm() {
+      overlay.style.display = 'flex';
+      lockBackground();
+    }
+    function hideForm() {
+      overlay.style.display = 'none';
+      unlockBackground();
+    }
+
+    // Show once after 3 seconds, on every page load.
+    window.addEventListener('DOMContentLoaded', () => {
+      setTimeout(showForm, 3000);
+    });
+
+    closeBtn.addEventListener('click', hideForm);
+    overlay.addEventListener('click', e => {
+      if (e.target === overlay) hideForm();
+    });
+
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      console.log('Submitted:', Object.fromEntries(new FormData(form)));
+      hideForm();
+    });
+
+   
+</script>
+
+
+    <script>
+document.getElementById("contactForm").addEventListener("submit", async function (e) {
+    e.preventDefault();
+
+    const formData = new FormData(this);
+    formData.append("access_key", "88eab9d8-d825-421d-b625-8444fcb05ecd");
+
+    try {
+        const response = await fetch("https://api.web3forms.com/submit", {
+            method: "POST",
+            body: formData
+        });
+
+        const result = await response.json();
+
+        if (result.success) {
+            alert("Form submitted successfully! ✅");
+            this.reset();
+            document.getElementById("overlay").style.display = "none"; // Close popup
+        } else {
+            alert("Form submission failed ❌: " + result.message);
+        }
+    } catch (error) {
+        alert("Something went wrong. Please try again later.");
+        console.error(error);
+    }
+});
+</script>
+
+  
+
+</body>
+</html>
+

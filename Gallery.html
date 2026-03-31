@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+ 
+  <title>Gallery</title>
+  <link rel="stylesheet" href="Gallery.css" />
+   <link rel="icon" type="image/png" href="images/academy logo.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- SEO Meta Tags -->
+  <meta name="description" content="Explore the vibrant campus ,workshops, and achievement celebrations at Profenaa NEET & JEE Academy. Serving students from Coimbatore, Pollachi.">
+  <meta name="keywords" content="NEET JEE Gallery, Classroom Photos, Workshop Photos, Campus Life,Profenaa Gallery, NEET coaching photos, JEE coaching photos, student achievements, campus events, classroom sessions ">
+  <meta name="author" content="Profenaa NEET & JEE Academy">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="Profenaa NEET & JEE Academy Gallery – Campus Life & Achievements">
+  <meta property="og:description" content="See interactive classroom sessions, workshops, and student achievements at Profenaa Academy. Programs for NEET & JEE aspirants from Coimbatore, Pollachi">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.profenaaneetjee.com/Gallery.html">
+  <meta property="og:image" content="images/academy logo.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Profenaa NEET & JEE Academy Gallery">
+  <meta name="twitter:description" content="Discover classroom sessions, workshops, and achievement celebrations at Profenaa NEET & JEE Academy in Coimbatore, Pollachi">
+  <meta name="twitter:image" content="images/academy logo.png">
+</head>
+<body>
+<!-- navbar  -->
+
+<div id="navbar-placeholder"></div>
+<script src="load.js"></script>
+
+
+    <!-- Section 1: Static Gallery -->
+     
+  <div class="gallery-container">
+    <section class="static-gallery">
+      <h2 class="gallery-title">Our Gallery</h2>
+
+      <div class="gallery-grid">
+        <div class="gallery-card">
+          <img src="images/gallary1.jpeg" alt="Toppers">
+          <div class="caption">Interactive classroom session with NEET toppers</div>
+        </div>
+        <div class="gallery-card">
+          <img src="images/gallary2.jpeg" alt="Students">
+          <div class="caption">Hands-on syllabus</div>
+        </div>
+        <div class="gallery-card">
+          <img src="images/gallery9.jpeg" alt="Achievement">
+          <div class="caption">Achievement day celebrations & awards</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Image Slider -->
+    <section class="slider-section">
+      <h3 class="slider-title">Moments</h3>
+      
+      <div class="slider-wrapper">
+        <span class="material-icons slider-arrow left-arrow" id="prevBtn">chevron_left</span>
+        
+        <div class="slider-container" id="slider">
+          <div class="slide"><img src="images/gallery14.jpeg" alt="Opening Ceremony"></div>
+          <div class="slide"><img src="images/gallary5.jpeg" alt="Opening Ceremony"></div>
+          <div class="slide"><img src="images/gallery7.jpeg" alt="Opening Ceremony"></div>
+          <div class="slide"><img src="images/gallery17.jpeg" alt="Opening Ceremony"></div>
+
+        </div>
+
+        <span class="material-icons slider-arrow right-arrow" id="nextBtn">chevron_right</span>
+      </div>
+    </section>
+
+    <section class="vibrant-campus-gallery">
+  <h3 class="slider-title">Our Vibrant Campus Life</h3>
+  <div class="vibrant-campus-grid">
+    <img src="images/gallery10.jpeg" alt="Encouraging Students">
+    <img src="images/gallery11.jpeg" alt="Encouraging Students">
+    <img src="images/gallery12.jpeg"alt="Encouraging Students">
+    <img src="images/gallery13.jpeg" alt="Encouraging Students">
+    <img src="images/gallery14.jpeg" alt="Encouraging Students">
+    <img src="images/gallery15.jpeg" alt="Encouraging Students">
+    <img src="images/gallery16.jpeg" alt="Encouraging Students">
+    <img src="images/gallery8.jpeg" alt="Encouraging Students">
+  </div>
+</section>
+</div>
+
+  <script src="Gallery.js"></script>
+
+<!-- Footer Placeholder -->
+<div id="footer-placeholder"></div>
+
+<!-- Load Footer -->
+<script src="footer.js"></script>
+
+   <!-- chat  -->
+<div class="floating-whatsapp" onclick="location.href='https://wa.me/+919500027638?text=Hello%20there!'">
+  <div class="icon-container">
+    <i class="fa fa-whatsapp" style="color: white; font-size: 30px;"></i>
+  </div>
+</div>
+
+<!-- form  -->
+
+<!-- Demo content -->
+  <div id="overlay">
+    <div id="popup">
+      <span class="close" id="closeBtn">×</span>
+      <h2>Enroll Now</h2>
+    <form id="contactForm">
+        <div class="input-group">
+          <label>Userame</label>
+          <input type="text" name="username" required>
+        </div>
+        <div class="input-group">
+          <label>Phone number</label>
+          <input type="tel" name="phone" required>
+        </div>
+        <div class="input-group">
+          <label>Email</label>
+          <input type="email" name="email" required>
+        </div>
+        <div class="input-group">
+          <label>course</label>
+          <input type="text" name="course" required>
+        </div>
+        <div class="input-group">
+          <label>Comment</label>
+          <textarea name="comment"></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Submit</button>
+      </form>
+    </div>
+  </div>
+
+<script>
+    const overlay = document.getElementById('overlay');
+    const form = document.getElementById('contactForm');
+    const closeBtn = document.getElementById('closeBtn');
+
+    function lockBackground() {
+      document.body.classList.add('modal-open');
+    }
+    function unlockBackground() {
+      document.body.classList.remove('modal-open');
+    }
+    function showForm() {
+      overlay.style.display = 'flex';
+      lockBackground();
+    }
+    function hideForm() {
+      overlay.style.display = 'none';
+      unlockBackground();
+    }
+
+    // Show once after 3 seconds, on every page load.
+    window.addEventListener('DOMContentLoaded', () => {
+      setTimeout(showForm, 3000);
+    });
+
+    closeBtn.addEventListener('click', hideForm);
+    overlay.addEventListener('click', e => {
+      if (e.target === overlay) hideForm();
+    });
+
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      console.log('Submitted:', Object.fromEntries(new FormData(form)));
+      hideForm();
+    });
+
+   
+</script>
+
+
+    <script>
+document.getElementById("contactForm").addEventListener("submit", async function (e) {
+    e.preventDefault();
+    const formData = new FormData(this);
+    formData.append("access_key", "88eab9d8-d825-421d-b625-8444fcb05ecd");
+
+    try {
+        const response = await fetch("https://api.web3forms.com/submit", {
+            method: "POST",
+            body: formData
+        });
+
+        const result = await response.json();
+
+        if (result.success) {
+            alert("Form submitted successfully! ✅");
+            this.reset();
+            document.getElementById("overlay").style.display = "none"; // Close popup
+        } else {
+            alert("Form submission failed ❌: " + result.message);
+        }
+    } catch (error) {
+        alert("Something went wrong. Please try again later.");
+        console.error(error);
+    }
+});
+</script>
+ 
+
+</body>
+</html>
